@@ -13,7 +13,7 @@ http://200.37.201.35:8000/play/a0b6/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 #EXTINF:-1 tvg-id="panamericana.pe" tvg-name="Panamericana" tvg-logo="https://i.imgur.com/uQhEDES.png" group-title="General",Panamericana
-http://38.87.224.20:2220/play/a007/index.m3u8
+http://190.93.224.42/PANAMERICANA/index.m3u8
 
 #EXTVLCOPT--http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -164,11 +164,6 @@ http://191.97.59.33:8000/play/a07r/index.m3u8
 #EXTVLCOPT:network-caching=1000
 #EXTINF:-1 tvg-id="sao14012" tvg-name="" tvg-logo="https://www.directvsports.com/__export/1674156850342/sites/dsports/arte/logo_dsports.svg" group-title="Deportes",DSports
 http://191.97.59.33:8000/play/a09t/index.m3u8
-
-#EXTVLCOPT--http-reconnect=true
-#EXTVLCOPT:network-caching=1000
-#EXTINF:-1 tvg-id="bitel" tvg-name="" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_480_270.png" group-title="Deportes",Bicolor+
-https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/bitel/bicolorfree_720p/chunks.m3u8
 
 #EXTVLCOPT--http-reconnect=true
 #EXTVLCOPT:network-caching=1000
